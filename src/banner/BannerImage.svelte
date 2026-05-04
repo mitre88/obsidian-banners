@@ -69,6 +69,7 @@
   class:draggable
   class:dragging
   style:object-position={objectPosStyle}
+  style:object-fit="cover"
   draggable={false}
   aria-hidden={true}
   on:mouseenter={hoverOn}
